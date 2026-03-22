@@ -1,0 +1,36 @@
+{
+  "server": {
+    "port": 3001,
+    "host": "localhost"
+  },
+  "claude": {
+    "binary": "claude",
+    "dangerouslySkipPermissions": true
+  },
+  "database": {
+    "path": "./data/agentforge.db"
+  },
+  "workspaces": {
+    "root": "./workspaces"
+  },
+  "orchestrator": {
+    "tickIntervalMs": 2000,
+    "maxConcurrentAgents": 3
+  },
+  "safety": {
+    "maxRounds": 50,
+    "tokenBudget": 500000,
+    "agentTokenBudget": 50000,
+    "agentTimeoutMs": 120000,
+    "maxConsecutiveFailures": 3,
+    "maxPoolMessages": 500
+  },
+  "moderation": {
+    "autoApproveTypes": ["status", "user_command"],
+    "requireCeoModeration": ["action", "query", "directive"]
+  },
+  "logging": {
+    "level": "info",
+    "pretty": true
+  }
+}
